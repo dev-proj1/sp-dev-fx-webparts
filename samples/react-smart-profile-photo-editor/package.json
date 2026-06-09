@@ -38,13 +38,13 @@
   "devDependencies": {
     "@microsoft/rush-stack-compiler-2.9": "0.7.16",
     "@microsoft/rush-stack-compiler-3.3": "0.3.5",
-    "@microsoft/sp-build-web": "1.11.0",
+    "@microsoft/sp-build-web": "1.23.1",
     "@microsoft/sp-module-interfaces": "1.11.0",
     "@microsoft/sp-tslint-rules": "1.11.0",
-    "@microsoft/sp-webpart-workbench": "1.11.0",
+    "@microsoft/sp-webpart-workbench": "1.12.0",
     "@types/chai": "3.4.34",
     "@types/mocha": "2.2.38",
-    "ajv": "~5.2.2",
+    "ajv": "~6.14.0",
     "gulp": "~3.9.1"
   }
 }
