@@ -23,7 +23,7 @@
     "adaptivecards": "^1.2.6",
     "adaptivecards-fabric": "^1.0.4",
     "adaptivecards-templating": "1.1.0",
-    "markdown-it": "^10.0.0",
+    "markdown-it": "^14.3.0",
     "office-ui-fabric-react": "6.214.0",
     "react": "16.8.5",
     "react-dom": "16.8.5"
@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@microsoft/rush-stack-compiler-3.3": "0.3.5",
-    "@microsoft/sp-build-web": "1.16.1",
+    "@microsoft/sp-build-web": "1.23.2",
     "@microsoft/sp-module-interfaces": "1.11.0",
     "@microsoft/sp-tslint-rules": "1.11.0",
     "@microsoft/sp-webpart-workbench": "1.12.1",
